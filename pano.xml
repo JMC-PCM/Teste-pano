@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour apprev="21010" hassounds="0" start="node1" appversion="7.1.11">
+  <panorama id="node1">
+    <input overlap="1" leveltilesize="510" levelingpitch="0" levelbiashidpi="1.000" levelingroll="0" height="320" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" width="320" levelbias="0.400">
+      <level preload="1" height="320" width="320" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-126.319">
+      <start fov="100" tilt="0" pan="0" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max fovfisheye="360" fov="140" tilt="90" scaletofit="1" pan="360" fovstereographic="330"/>
+    </view>
+    <userdata nodeid="node1" copyright="" info="" author="" description="" comment="" heading="-126.319" datetime="" tags="vrtour" title="" source="" customnodeid="" longitude="-38.65015179" latitude="-3.85654471"/>
+    <hotspots smoothmovement="0" height="20" wordwrap="1" width="180">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" wordwrap="1" textcolor="0x000000" borderalpha="1" bordercolor="0x000000" backgroundalpha="1" enabled="1" height="20" borderradius="1" width="180" background="1"/>
+      <polystyle backgroundcolor="0x0000ff" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-183.9" distance="6.24956" title="" skinid="ht_node" tilt="-8.42" url="{node4}" target="168.5/0.6/100.0" id="Point01"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" zoomafteroutfov="40" zoomout="0" type="crossdissolve" blendcolor="0x000000" enabled="1" zoomfov="40" zoomin="0" delay="none" zoomoutpause="1" blendtime="1" softedge="0" zoomafterinfov="140"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0"/>
+    <control hideabout="0" zoomcentercursor="1" lockedkeyboardzoom="0" lockedwheel="0" dblclickfullscreen="0" speedwheel="1" sensitivity="8" rubberband="0" lockedmouse="0" contextvr="1" contextprojections="0" simulatemass="1" invertcontrol="1" contextfullscreen="1" invertwheel="0" lockedkeyboard="0"/>
+  </panorama>
+  <panorama id="node4">
+    <input overlap="1" leveltilesize="510" levelingpitch="0" levelbiashidpi="1.000" levelingroll="0" height="320" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" width="320" levelbias="0.400">
+      <level preload="1" height="320" width="320" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="245.667">
+      <start fov="100" tilt="0" pan="0" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max fovfisheye="360" fov="140" tilt="90" scaletofit="1" pan="360" fovstereographic="330"/>
+    </view>
+    <userdata nodeid="node4" copyright="" streetviewlink="https://www.google.com/maps/@-3.8565527,-38.6501169,3a,75y/data=!3m4!1e1!3m2!1sCIABIhCr05jYWONx-rkh04Hc3y49!2e10" info="" author="" description="" comment="" heading="245.667" datetime="" tags="vrtour" title="" source="" customnodeid="" longitude="-38.65010754" latitude="-3.85650993"/>
+    <hotspots smoothmovement="0" height="20" wordwrap="1" width="180">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" wordwrap="1" textcolor="0x000000" borderalpha="1" bordercolor="0x000000" backgroundalpha="1" enabled="1" height="20" borderradius="1" width="180" background="1"/>
+      <polystyle backgroundcolor="0x0000ff" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-13.67" distance="6.24956" title="" skinid="ht_node" tilt="-27.45" url="{node1}" target="" id="Point01"/>
+      <hotspot description="" pan="-195.97" distance="7.58817" title="" skinid="ht_node" tilt="-16.07" url="{node3}" target="179.8/-2.9/100.0" id="Point02"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" zoomafteroutfov="40" zoomout="0" type="crossdissolve" blendcolor="0x000000" enabled="1" zoomfov="40" zoomin="0" delay="none" zoomoutpause="1" blendtime="1" softedge="0" zoomafterinfov="140"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0"/>
+    <control hideabout="0" zoomcentercursor="1" lockedkeyboardzoom="0" lockedwheel="0" dblclickfullscreen="0" speedwheel="1" sensitivity="8" rubberband="0" lockedmouse="0" contextvr="1" contextprojections="0" simulatemass="1" invertcontrol="1" contextfullscreen="1" invertwheel="0" lockedkeyboard="0"/>
+  </panorama>
+  <panorama id="node3">
+    <input overlap="1" leveltilesize="510" levelingpitch="0" levelbiashidpi="1.000" levelingroll="0" height="320" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" width="320" levelbias="0.400">
+      <level preload="1" height="320" width="320" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-107.286">
+      <start fov="100" tilt="0" pan="0" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max fovfisheye="360" fov="140" tilt="90" scaletofit="1" pan="360" fovstereographic="330"/>
+    </view>
+    <userdata nodeid="node3" copyright="" streetviewlink="https://www.google.com/maps/@-3.8563761,-38.65018,3a,75y/data=!3m4!1e1!3m2!1sCIABIhCDGl94RPPkKD3eyco099Lx!2e10" info="" author="" description="" comment="" heading="-107.286" datetime="" tags="vrtour" title="" source="" customnodeid="" longitude="-38.65004584" latitude="-3.85648048"/>
+    <hotspots smoothmovement="0" height="20" wordwrap="1" width="180">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" wordwrap="1" textcolor="0x000000" borderalpha="1" bordercolor="0x000000" backgroundalpha="1" enabled="1" height="20" borderradius="1" width="180" background="1"/>
+      <polystyle backgroundcolor="0x0000ff" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-355.88" distance="7.58817" title="" skinid="ht_node" tilt="-8.22" url="{node4}" target="" id="Point01"/>
+      <hotspot description="" pan="-178.06" distance="3.80233" title="JMC TRANSPORTES LTDA" skinid="ht_node" tilt="-4.93" url="{node5}" target="164.8/-6.1/100.0" id="Point02"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" zoomafteroutfov="40" zoomout="0" type="crossdissolve" blendcolor="0x000000" enabled="1" zoomfov="40" zoomin="0" delay="none" zoomoutpause="1" blendtime="1" softedge="0" zoomafterinfov="140"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0"/>
+    <control hideabout="0" zoomcentercursor="1" lockedkeyboardzoom="0" lockedwheel="0" dblclickfullscreen="0" speedwheel="1" sensitivity="8" rubberband="0" lockedmouse="0" contextvr="1" contextprojections="0" simulatemass="1" invertcontrol="1" contextfullscreen="1" invertwheel="0" lockedkeyboard="0"/>
+  </panorama>
+  <panorama id="node5">
+    <input overlap="1" leveltilesize="510" levelingpitch="0" levelbiashidpi="1.000" levelingroll="0" height="320" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" width="320" levelbias="0.400">
+      <level preload="1" height="320" width="320" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-124.461">
+      <start fov="100" tilt="0" pan="0" projection="4"/>
+      <flyin fov="170" tilt="-90" pan="0" projection="9"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max fovfisheye="360" fov="140" tilt="90" scaletofit="1" pan="360" fovstereographic="330"/>
+    </view>
+    <userdata nodeid="node5" copyright="" streetviewlink="https://www.google.com/maps/@-3.8562811,-38.6501934,3a,75y/data=!3m4!1e1!3m2!1sCIABIhAGLRJsHqbQ78oAT7b-_XS2!2e10" info="" author="" description="" comment="" heading="-124.461" datetime="" tags="vrtour" title="JMC TRANSPORTES LTDA" source="" customnodeid="" longitude="-38.65001633" latitude="-3.85646309"/>
+    <hotspots smoothmovement="0" height="20" wordwrap="1" width="180">
+      <label backgroundcolor="0xffffff" textalpha="1" border="1" wordwrap="1" textcolor="0x000000" borderalpha="1" bordercolor="0x000000" backgroundalpha="1" enabled="1" height="20" borderradius="1" width="180" background="1"/>
+      <polystyle backgroundcolor="0x0000ff" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1" mode="0" borderalpha="1"/>
+      <hotspot description="" pan="-11.92" distance="3.80233" title="" skinid="ht_node" tilt="-2.64" url="{node3}" target="" id="Point01"/>
+    </hotspots>
+    <media/>
+    <transition zoomspeed="2" zoomafteroutfov="40" zoomout="0" type="crossdissolve" blendcolor="0x000000" enabled="1" zoomfov="40" zoomin="0" delay="none" zoomoutpause="1" blendtime="1" softedge="0" zoomafterinfov="140"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0"/>
+    <control hideabout="0" zoomcentercursor="1" lockedkeyboardzoom="0" lockedwheel="0" dblclickfullscreen="0" speedwheel="1" sensitivity="8" rubberband="0" lockedmouse="0" contextvr="1" contextprojections="0" simulatemass="1" invertcontrol="1" contextfullscreen="1" invertwheel="0" lockedkeyboard="0"/>
+  </panorama>
+  <masternode>
+    <userdata title="" copyright="" author="" description="" comment="" tags=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+  <map mapurltemplate="http://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" type="web" mapstyle="streets" mapmaxzoom="18" title="" index="0" id="Map01" mapprovider="openstreetmap" googlecustomstylecode=""/>
+</tour>
